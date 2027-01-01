@@ -8,7 +8,7 @@ This page explains how to confirm that `DiceRollWords.ods` is authentic and unmo
 - Full fingerprint (40 characters): `F7882221CEBBABD8CE89F7B50BB7E1F4D295A147`
 - Public key: `publickey.asc` in this repository
 
-If available, compare the fingerprint above with other, out of band locations, I have published it.
+If available, compare the fingerprint above with other, out of band locations, where I have published it.
 
 ## Steps
 
