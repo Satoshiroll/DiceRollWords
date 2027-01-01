@@ -1,5 +1,4 @@
 Version 0.3 Beta – Not ready for wallet use.
-
 Mike Miller, 2027 - Creative Commons Attribution-ShareAlike 4.0 International
 https://github.com/Satoshiroll/DiceRollWords
 
