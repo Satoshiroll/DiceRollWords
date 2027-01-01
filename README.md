@@ -1,5 +1,5 @@
-Version 0.3 Beta – Not ready for wallet use.
-Mike Miller, 2027 - Creative Commons Attribution-ShareAlike 4.0 International
+Version 0.3 Beta – Not ready for wallet use.  
+Mike Miller, 2027 - Creative Commons Attribution-ShareAlike 4.0 International  
 https://github.com/Satoshiroll/DiceRollWords
 
 WARNING: This is a power-user tool. Garbage in, garbage out, applies here. There is nothing here to prevent you from doing something stupid. Poor input will produce a bad, or predictable mnemonic phrase, which will put your wallet and money at risk.
